@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">CryptoTracker</string>
+
+    <!-- Navigation -->
+    <string name="title_markets">Markets</string>
+    <string name="title_watchlist">Watchlist</string>
+
+    <!-- Market list -->
+    <string name="search_hint">Search by name or symbol</string>
+    <string name="empty_markets">No coins to show right now.</string>
+    <string name="empty_search">No coins match \"%1$s\".</string>
+
+    <!-- Watchlist -->
+    <string name="empty_watchlist">Your watchlist is empty.\nOpen a coin and tap the star to add it.</string>
+
+    <!-- Coin detail -->
+    <string name="label_high_24h">24h high</string>
+    <string name="label_low_24h">24h low</string>
+    <string name="label_market_cap">Market cap</string>
+    <string name="label_rank">Rank</string>
+    <string name="label_change_24h">24h change</string>
+    <string name="rank_format">#%1$d</string>
+    <string name="value_not_available">—</string>
+    <string name="action_add_favorite">Add to watchlist</string>
+    <string name="action_remove_favorite">Remove from watchlist</string>
+    <string name="message_favorite_added">%1$s added to watchlist</string>
+    <string name="message_favorite_removed">%1$s removed from watchlist</string>
+
+    <!-- Errors -->
+    <string name="action_retry">Retry</string>
+    <string name="error_network">No internet connection. Check your network and try again.</string>
+    <string name="error_rate_limit">Too many requests. The free CoinGecko API is rate limited — wait a moment and try again.</string>
+    <string name="error_server">The server could not process the request. Please try again later.</string>
+    <string name="error_not_found">This coin could not be found.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+    <string name="message_showing_cached">%1$s Showing saved data.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_coin_icon">%1$s icon</string>
+</resources>

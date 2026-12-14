@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/marketListFragment">
+
+    <fragment
+        android:id="@+id/marketListFragment"
+        android:name="com.example.cryptotracker.presentation.market.MarketListFragment"
+        android:label="@string/title_markets">
+        <action
+            android:id="@+id/action_marketList_to_coinDetail"
+            app:destination="@id/coinDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/watchlistFragment"
+        android:name="com.example.cryptotracker.presentation.watchlist.WatchlistFragment"
+        android:label="@string/title_watchlist">
+        <action
+            android:id="@+id/action_watchlist_to_coinDetail"
+            app:destination="@id/coinDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/coinDetailFragment"
+        android:name="com.example.cryptotracker.presentation.detail.CoinDetailFragment"
+        android:label="{coinName}">
+        <argument
+            android:name="coinId"
+            app:argType="string" />
+        <argument
+            android:name="coinName"
+            app:argType="string" />
+    </fragment>
+</navigation>

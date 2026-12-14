@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Item ids must match the destination ids in nav_graph.xml for NavigationUI to link them. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/marketListFragment"
+        android:icon="@drawable/ic_show_chart_24"
+        android:title="@string/title_markets" />
+    <item
+        android:id="@+id/watchlistFragment"
+        android:icon="@drawable/ic_star_24"
+        android:title="@string/title_watchlist" />
+</menu>
